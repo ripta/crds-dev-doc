@@ -37,5 +37,7 @@ steps:
 
         docker push "gcr.io/$PROJECT_ID/crds-dev-doc:commit-$SHORT_SHA"
 
+timeout: 900s
+
 options:
   logging: CLOUD_LOGGING_ONLY
